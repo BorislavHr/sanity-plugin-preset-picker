@@ -18,7 +18,7 @@ hero backgrounds, colour themes, layouts, card styles. The document stores a pla
 npm install sanity-plugin-preset-picker
 ```
 
-Requires Sanity Studio v6 and React 19.2+.
+Requires Sanity Studio v6 (6.27 or later) or v7, React 19.2.2+ and Node.js 22.12+.
 
 ## Usage
 
